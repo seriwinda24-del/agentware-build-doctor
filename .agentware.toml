@@ -1,0 +1,8 @@
+[project]
+track = "T5"
+pitch = "The Build Doctor — a CI triage agent that re-runs a failed job once, tells flaky failures apart from real bugs, and knows when to stop."
+
+[agent]
+name = "build-doctor"
+entrypoint = "python -m build_doctor"
+python = "3.12"
