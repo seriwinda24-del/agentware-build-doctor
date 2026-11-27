@@ -1,0 +1,8 @@
+# Secrets and local state — never commit.
+.env
+*.db
+__pycache__/
+*.pyc
+.venv/
+agent_actions.db
+.agent/OFF
